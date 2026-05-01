@@ -1,0 +1,710 @@
+{
+  "users": [
+    {
+      "id": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1",
+      "username": "admin123",
+      "password": "$2b$10$IfTRZ/gfXxyLFwdMA/OMcezUspkqtCPmIW5vCS0iBcfCgWOcDBFZG"
+    },
+    {
+      "id": "db12e0c1-be35-47b4-b082-ebc94eb56beb",
+      "username": "test_student",
+      "password": "$2b$10$zA47iSf4DXDAW893KtesR.DnGDtf1eBhAvky6akpAmIFZxdCJfeqy"
+    },
+    {
+      "id": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "username": "test_teacher",
+      "password": "$2b$10$dxLS/jNlAA05nBxla3uje.CUFLTftp6tWuf2RLJrRrf/l7pGWm23K"
+    },
+    {
+      "id": "98ad2c79-b104-43e0-b2d2-d36f6858bd19",
+      "username": "aarav_m",
+      "password": "$2b$10$UFqAFEMdKX4Znzw0MFhraeth8tMHI/RFDKntiE10fWIplaPfK20Ou"
+    },
+    {
+      "id": "c9f84940-0ba3-4222-89ef-69407f36fb57",
+      "username": "diya_k",
+      "password": "$2b$10$mzpZgVvlu5ejq62TXOIkM.4LWQvZU2QxtkNT7uRRoAOq.EHnfKcYK"
+    },
+    {
+      "id": "254cd538-1168-4053-a695-f417997123f2",
+      "username": "rohan_g",
+      "password": "$2b$10$zxPFu5a0yY5.lDC/K1L8TumCd.xamwWnhEI9zULlM4kXZ5FJRy72O"
+    },
+    {
+      "id": "78ea97f2-252c-48c3-ae4d-6e3539989804",
+      "username": "neha_s",
+      "password": "$2b$10$cL6Xn0PWGLOnVbSILpSkne9ZxV/EPUkH8w/75eOtN7iooa4YclRnG"
+    },
+    {
+      "id": "92426ef1-c613-444d-a3a2-8a650fc47815",
+      "username": "arjun_v",
+      "password": "$2b$10$6zc3pKAlxyBvTmo.fazQ0.kEql8cbm.vdzwqkKSsOT9YLZUDNmudq"
+    },
+    {
+      "id": "fa0c8be9-3b74-45dc-92d7-d7f2224316a5",
+      "username": "sara_k",
+      "password": "$2b$10$2OmQBJkOHVeL4mKwjoVJf.sXpeLn1UUCgnmOltGWIyCnIQ7575o2e"
+    }
+  ],
+  "roles": {
+    "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1": "admin",
+    "db12e0c1-be35-47b4-b082-ebc94eb56beb": "student",
+    "85a6fd0b-bf67-47b1-a905-e4af7fb06cae": "teacher",
+    "98ad2c79-b104-43e0-b2d2-d36f6858bd19": "student",
+    "c9f84940-0ba3-4222-89ef-69407f36fb57": "student",
+    "254cd538-1168-4053-a695-f417997123f2": "student",
+    "78ea97f2-252c-48c3-ae4d-6e3539989804": "teacher",
+    "92426ef1-c613-444d-a3a2-8a650fc47815": "teacher",
+    "fa0c8be9-3b74-45dc-92d7-d7f2224316a5": "teacher"
+  },
+  "schools": [
+    {
+      "id": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "name": "Green Valley High"
+    },
+    {
+      "id": "b4962509-591a-4fa3-bb6a-e6f583b2123a",
+      "name": "Riverdale Academy"
+    }
+  ],
+  "pendingStudents": [],
+  "pendingTeachers": [],
+  "profiles": {
+    "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1": {
+      "role": "admin",
+      "name": "Admin"
+    },
+    "db12e0c1-be35-47b4-b082-ebc94eb56beb": {
+      "role": "student",
+      "name": "Test Student",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3"
+    },
+    "85a6fd0b-bf67-47b1-a905-e4af7fb06cae": {
+      "role": "teacher",
+      "name": "Test Teacher",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3"
+    },
+    "98ad2c79-b104-43e0-b2d2-d36f6858bd19": {
+      "name": "Aarav Mehta",
+      "email": "aarav.mehta@example.com",
+      "role": "student",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "studentId": "STU1001",
+      "rollNumber": "12",
+      "className": "8",
+      "section": "A"
+    },
+    "c9f84940-0ba3-4222-89ef-69407f36fb57": {
+      "name": "Diya Kapoor",
+      "email": "diya.kapoor@example.com",
+      "role": "student",
+      "schoolId": "b4962509-591a-4fa3-bb6a-e6f583b2123a",
+      "studentId": "STU1002",
+      "rollNumber": "7",
+      "className": "7",
+      "section": "B"
+    },
+    "254cd538-1168-4053-a695-f417997123f2": {
+      "name": "Rohan Gupta",
+      "email": "rohan.g@example.com",
+      "role": "student",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "studentId": "STU1003",
+      "rollNumber": "4",
+      "className": "9",
+      "section": "C",
+      "allowExternalView": true
+    },
+    "78ea97f2-252c-48c3-ae4d-6e3539989804": {
+      "name": "Neha Sharma",
+      "email": "neha.sharma@example.com",
+      "role": "teacher",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "teacherId": "TCH2001",
+      "subject": "Mathematics"
+    },
+    "92426ef1-c613-444d-a3a2-8a650fc47815": {
+      "name": "Arjun Verma",
+      "email": "arjun.verma@example.com",
+      "role": "teacher",
+      "schoolId": "b4962509-591a-4fa3-bb6a-e6f583b2123a",
+      "teacherId": "TCH2002",
+      "subject": "Science"
+    },
+    "fa0c8be9-3b74-45dc-92d7-d7f2224316a5": {
+      "name": "Sara Khan",
+      "email": "sara.khan@example.com",
+      "role": "teacher",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "teacherId": "TCH2003",
+      "subject": "English"
+    }
+  },
+  "tasks": [
+    {
+      "id": "2f2b757d-8676-46a5-8e96-6819753d3d4a",
+      "title": "Recycle Drive",
+      "description": "Collect and sort recyclables.",
+      "proofType": "photo",
+      "maxPoints": 8,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "createdAt": 1777477439240,
+      "groupMode": "group",
+      "maxGroupSize": 4
+    },
+    {
+      "id": "7c18a2fe-0fe3-4610-8691-0c4d70f84d01",
+      "title": "Plant a Tree",
+      "description": "Plant a sapling in your neighborhood.",
+      "proofType": "photo",
+      "maxPoints": 10,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "createdAt": 1777477439240,
+      "groupMode": "solo"
+    }
+  ],
+  "submissions": [],
+  "groups": [],
+  "announcements": [
+    {
+      "id": "b4e23974-7a48-4baf-8a08-41528bbaa4f8",
+      "title": "Global Eco Week Kickoff",
+      "body": "Welcome to Eco Week! Participate in events and earn points.",
+      "createdAt": 1777477381874,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1",
+      "schoolId": "",
+      "visibility": "global"
+    },
+    {
+      "id": "5fed01b7-c052-4ba1-b10e-a5d82aa3dee4",
+      "title": "New Global Quiz Series",
+      "body": "Try the Global Climate Action quiz now.",
+      "createdAt": 1777477381875,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1",
+      "schoolId": "",
+      "visibility": "global"
+    },
+    {
+      "id": "de89bf9d-ecee-4b87-a570-8608f57ae2bf",
+      "title": "Scholarships",
+      "body": "Top eco-scorers will be considered for scholarships.",
+      "createdAt": 1777477381876,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1",
+      "schoolId": "",
+      "visibility": "global"
+    },
+    {
+      "id": "8b1a2a42-49cd-4282-a0f4-a2ff6822f0f7",
+      "title": "School Assembly on Monday",
+      "body": "Please assemble by 8:30 AM in the auditorium.",
+      "createdAt": 1777477381874,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "visibility": "school"
+    },
+    {
+      "id": "0610918d-931b-4959-8688-e860b9baf560",
+      "title": "Science Fair Registrations Open",
+      "body": "Register your teams by Friday.",
+      "createdAt": 1777477381875,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "visibility": "school"
+    },
+    {
+      "id": "d5528c99-0818-4d6d-9542-0d3810c028c4",
+      "title": "New Library Books Available",
+      "body": "Visit the library to check out the latest arrivals.",
+      "createdAt": 1777477381876,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "visibility": "school"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "862c07d2-d677-4c70-9e72-b61fce888738",
+      "title": "Global Climate Report Summary",
+      "description": "Summarize the latest IPCC climate report in 1 page (PDF/DOC).",
+      "deadline": "2026-05-06T15:43:01.874Z",
+      "maxPoints": 10,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1",
+      "schoolId": "",
+      "createdAt": 1777477381874,
+      "visibility": "global"
+    },
+    {
+      "id": "bd3b3a33-76f1-4c4f-9e19-993901e7b2e5",
+      "title": "Ocean Conservation Review",
+      "description": "Review 3 ocean protection initiatives and propose one idea.",
+      "deadline": "2026-05-13T15:43:01.874Z",
+      "maxPoints": 8,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1",
+      "schoolId": "",
+      "createdAt": 1777477381875,
+      "visibility": "global"
+    },
+    {
+      "id": "edd62a67-6f06-4ed0-9cb1-0fb7f3757415",
+      "title": "Essay on Renewable Energy",
+      "description": "500-700 words. Upload as PDF/DOC.",
+      "deadline": "2026-05-04T15:43:01.874Z",
+      "maxPoints": 10,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "createdAt": 1777477381874,
+      "visibility": "school"
+    },
+    {
+      "id": "b978ad38-d283-4e5c-8cf6-bc39fd699852",
+      "title": "Waste Audit Report",
+      "description": "Audit household waste for 3 days and propose reductions.",
+      "deadline": "2026-05-08T15:43:01.874Z",
+      "maxPoints": 8,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "createdAt": 1777477381875,
+      "visibility": "school"
+    }
+  ],
+  "assignmentSubmissions": [],
+  "quizzes": [
+    {
+      "id": "75d7e917-f2d4-4451-9760-046bc2acf980",
+      "title": "Earth Basics (Global)",
+      "description": "General planet awareness",
+      "points": 3,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1",
+      "schoolId": "",
+      "createdAt": 1777477381873,
+      "visibility": "global",
+      "questions": [
+        {
+          "id": "e7ef8c8c-454a-4704-9a6c-ca1d72007222",
+          "text": "Which gas is most abundant in Earth's atmosphere?",
+          "options": [
+            "Nitrogen",
+            "Oxygen",
+            "Carbon Dioxide",
+            "Argon"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "585049c4-c570-45c3-8465-0eed4aa0f770",
+          "text": "Approximate age of Earth?",
+          "options": [
+            "4.5 billion years",
+            "450 million years",
+            "45 million years",
+            "13.8 billion years"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "07991253-6fdf-4ee5-8a4c-171ac32ebf2a",
+          "text": "What percentage of Earth's surface is covered by water?",
+          "options": [
+            "71%",
+            "50%",
+            "29%",
+            "90%"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    },
+    {
+      "id": "cce6bd1e-b830-4f99-a70a-2220e60cd460",
+      "title": "School Science Quiz",
+      "description": "Test your science knowledge! (School only)",
+      "points": 3,
+      "createdByUserId": "85a6fd0b-bf67-47b1-a905-e4af7fb06cae",
+      "schoolId": "4d6da0b9-cdf4-472a-86b9-30405fda6be3",
+      "createdAt": 1777477381874,
+      "visibility": "school",
+      "questions": [
+        {
+          "id": "3b451dc1-8469-428a-8756-cdab137640cd",
+          "text": "What is H2O commonly known as?",
+          "options": [
+            "Water",
+            "Oxygen",
+            "Hydrogen",
+            "Salt"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "fb2c1ac7-b393-43d2-82fe-d71898a3b495",
+          "text": "Which planet is known as the Red Planet?",
+          "options": [
+            "Mars",
+            "Venus",
+            "Jupiter",
+            "Saturn"
+          ],
+          "answerIndex": 0
+        },
+        {
+          "id": "d8813b54-e07e-4710-96dc-6cca38181250",
+          "text": "What force keeps us on the ground?",
+          "options": [
+            "Gravity",
+            "Magnetism",
+            "Friction",
+            "Wind"
+          ],
+          "answerIndex": 0
+        }
+      ]
+    }
+  ],
+  "quizAttempts": [],
+  "gamePlays": [
+    {
+      "id": "65d6d958-0bc7-4cdc-a9d4-015942203406",
+      "gameId": "electricity-quiz",
+      "studentUserId": "254cd538-1168-4053-a695-f417997123f2",
+      "playedAt": 1777511217567,
+      "points": 95
+    },
+    {
+      "id": "1f8b8b3c-f989-4f1d-8a9a-69698d8494c4",
+      "gameId": "runner",
+      "studentUserId": "254cd538-1168-4053-a695-f417997123f2",
+      "playedAt": 1777511474595,
+      "points": 90
+    },
+    {
+      "id": "e87fb595-78df-45fd-a80b-ecc576a3b1f0",
+      "gameId": "seaprotector",
+      "studentUserId": "254cd538-1168-4053-a695-f417997123f2",
+      "playedAt": 1777518007426,
+      "points": 100
+    },
+    {
+      "id": "9de5b16c-4749-46b9-947d-1474865db130",
+      "gameId": "seaprotector",
+      "studentUserId": "254cd538-1168-4053-a695-f417997123f2",
+      "playedAt": 1777525890047
+    },
+    {
+      "id": "088b02a5-8e63-4d4f-93ca-4ee2fae545e5",
+      "gameId": "eco-arrow-harmony",
+      "studentUserId": "254cd538-1168-4053-a695-f417997123f2",
+      "playedAt": 1777525934897,
+      "points": 85
+    },
+    {
+      "id": "f7c1c60f-b9ed-4c84-ade8-198a9978acf3",
+      "gameId": "eco-arrow-harmony",
+      "studentUserId": "254cd538-1168-4053-a695-f417997123f2",
+      "playedAt": 1777526329766
+    }
+  ],
+  "games": [
+    {
+      "id": "seaverse-ocean-guardian",
+      "name": "SeaVerse: Ocean Guardian",
+      "category": "wildlife",
+      "description": "Protect and restore our oceans. Complete missions to save marine life, stop pollution, and learn about ocean conservation.",
+      "difficulty": "Medium",
+      "points": 100,
+      "icon": "🌊",
+      "externalUrl": "https://meek-haupia-394af9.netlify.app/",
+      "image": "/api/image/360_F_819000674_C4KBdZyevZiKOZUXUqDnx7Vq1Hjskq3g.jpg",
+      "createdAt": 1777477381875,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "eco-word-spell",
+      "name": "Eco Word Spell",
+      "category": "fun",
+      "description": "Build environmental vocabulary by spelling eco-themed words in a fast, fun challenge.",
+      "difficulty": "Easy",
+      "points": 75,
+      "icon": "🔤",
+      "externalUrl": "https://eco-word-spell.lovable.app/",
+      "image": "/api/image/1080p-nature-background-nfkrrkh7da3eonyn.jpg",
+      "createdAt": 1777477381876,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "sorting-stories",
+      "name": "Sorting Stories",
+      "category": "recycling",
+      "description": "Sort choices in story-based scenarios to practice better waste and recycling decisions.",
+      "difficulty": "Easy",
+      "points": 80,
+      "icon": "📚",
+      "externalUrl": "https://sorting-stories-game.lovable.app/",
+      "image": "/api/image/360_F_628835191_EMMgdwXxjtd3yLBUguiz5UrxaxqByvUc.jpg",
+      "createdAt": 1777477381877,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "eco-arrow-harmony",
+      "name": "Eco Arrow Harmony",
+      "category": "climate",
+      "description": "Follow eco-guided arrow flows to learn sustainable pathways in an interactive challenge.",
+      "difficulty": "Medium",
+      "points": 85,
+      "icon": "🎯",
+      "externalUrl": "https://eco-arrow-harmony.lovable.app/",
+      "image": "/api/image/golden-sunset-hd-backgrounds-captivatings-for-serene-scenes-photo.jpg",
+      "createdAt": 1777477381878,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "eco-balance-grid",
+      "name": "Eco Balance Grid",
+      "category": "habits",
+      "description": "Balance environmental choices on a grid to build smart, sustainable daily habits.",
+      "difficulty": "Medium",
+      "points": 90,
+      "icon": "🧩",
+      "externalUrl": "https://eco-balance-grid.lovable.app/",
+      "image": "/api/image/beautiful-morning-view-indonesia-panorama-landscape-paddy-fields-with-beauty-color-and-sky-natural-light-photo.jpg",
+      "createdAt": 1777477381879,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "bad-gas-hunter",
+      "name": "Bad Gas Hunter",
+      "category": "climate",
+      "description": "Hunt down harmful emissions and boost cleaner air through fast action.",
+      "difficulty": "Medium",
+      "points": 95,
+      "icon": "🛰️",
+      "externalUrl": "https://badgashunter.netlify.app/",
+      "image": "/api/image/background-pictures-nature-hd-images-1920x1200-wallpaper-preview.jpg",
+      "createdAt": 1777477381880,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "eco-hit",
+      "name": "Eco Hit",
+      "category": "fun",
+      "description": "Quick reflex eco challenge: hit the right sustainability targets and rack up points.",
+      "difficulty": "Easy",
+      "points": 85,
+      "icon": "🎯",
+      "externalUrl": "https://eco-hit.netlify.app/",
+      "image": "/api/image/nature-319.jpg",
+      "createdAt": 1777477381881,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "eco-shoot",
+      "name": "Eco Shoot",
+      "category": "wildlife",
+      "description": "Action-packed shooter experience with an environmental mission focus.",
+      "difficulty": "Hard",
+      "points": 120,
+      "icon": "🚀",
+      "externalUrl": "https://ecoshoot.netlify.app/",
+      "image": "/api/image/b1573252592009209d45a186360dea8c.jpg",
+      "createdAt": 1777477381882,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "matching-pairs-date",
+      "name": "Matching Pairs Date",
+      "category": "fun",
+      "description": "A fast memory and matching challenge with a playful date-night style twist.",
+      "difficulty": "Easy",
+      "points": 75,
+      "icon": "💞",
+      "externalUrl": "https://matchingpairsdate.netlify.app/",
+      "image": "/api/image/Bhpd8.jpg",
+      "createdAt": 1777477381883,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "tsunami-expedition",
+      "name": "Tsunami Expedition",
+      "category": "climate",
+      "description": "Explore wave and disaster awareness through a challenge built around environmental resilience.",
+      "difficulty": "Medium",
+      "points": 95,
+      "icon": "🌊",
+      "externalUrl": "https://tsunamiexp.netlify.app/",
+      "image": "/api/image/pngtree-abstract-cloudy-background-beautiful-natural-streaks-of-sky-and-clouds-red-image_15684333.jpg",
+      "createdAt": 1777477381884,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "mineral-expedition",
+      "name": "Mineral Expedition",
+      "category": "wildlife",
+      "description": "Discover mineral-themed exploration in a guided adventure focused on terrain and earth science.",
+      "difficulty": "Medium",
+      "points": 90,
+      "icon": "⛏️",
+      "externalUrl": "https://mineralexp.netlify.app/",
+      "image": "/api/image/pngtree-cb-background-hd-2022-download-picsart-and-snapseed-photo-editing-picture-image_15546523.jpg",
+      "createdAt": 1777477381885,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "environment-word-explorer",
+      "name": "Environment Word Explorer",
+      "category": "fun",
+      "description": "Explore and master environmental words in a fun, educational game session.",
+      "difficulty": "Easy",
+      "points": 80,
+      "icon": "📖",
+      "externalUrl": "https://evironmentwordexplorer.netlify.app/",
+      "image": "/api/image/stunning-high-resolution-nature-and-landscape-backgrounds-breathtaking-scenery-in-hd-photo.jpg",
+      "createdAt": 1777477381886,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "acquamind",
+      "name": "AcquaMind",
+      "category": "habits",
+      "description": "Interactive water-awareness challenge focused on smarter use, conservation habits, and environmental impact.",
+      "difficulty": "Medium",
+      "points": 95,
+      "icon": "💧",
+      "externalUrl": "https://acquamind.netlify.app/",
+      "image": "/api/image/stunning-high-resolution-nature-and-landscape-backgrounds-breathtaking-scenery-in-hd-photo.jpg",
+      "createdAt": 1777477381887,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "waste-segregation",
+      "name": "Waste Segregation",
+      "category": "recycling",
+      "description": "Drag items into the correct bins.",
+      "difficulty": "Easy",
+      "points": 5,
+      "icon": "♻️",
+      "externalUrl": "/games/",
+      "createdAt": 1777477381888,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "eco-home-challenge",
+      "name": "Eco-Home Challenge",
+      "category": "habits",
+      "description": "Fix bad habits in a room.",
+      "difficulty": "Easy",
+      "points": 8,
+      "icon": "🏠",
+      "externalUrl": "/games/",
+      "createdAt": 1777477381889,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "recycling-factory-puzzle",
+      "name": "Recycling Factory Puzzle",
+      "category": "recycling",
+      "description": "Reorder the factory line correctly.",
+      "difficulty": "Medium",
+      "points": 20,
+      "icon": "🏭",
+      "externalUrl": "/games/",
+      "createdAt": 1777477381890,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "ocean-cleanup",
+      "name": "Ocean Cleanup",
+      "category": "recycling",
+      "description": "Collect plastic, avoid fish.",
+      "difficulty": "Easy",
+      "points": 10,
+      "icon": "🚤",
+      "externalUrl": "/games/",
+      "createdAt": 1777477381891,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "ecoenergy-quest",
+      "name": "EcoEnergy Quest",
+      "category": "habits",
+      "description": "Explore real rooms and complete quizzes about home appliances to master energy-saving habits. Score 4+ stars on every appliance to complete each level!",
+      "difficulty": "Medium",
+      "points": 50,
+      "icon": "⚡",
+      "externalUrl": "/api/image/beautiful-morning-view-indonesia-panorama-landscape-paddy-fields-with-beauty-color-and-sky-natural-light-photo.jpg",
+      "image": "https://eco-electricity-mbvs.vercel.app/",
+      "createdAt": 1777507347172,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "funrun",
+      "name": "FunRun",
+      "category": "fun",
+      "difficulty": "Medium",
+      "points": 50,
+      "icon": "🐕",
+      "externalUrl": "https://fun-game-seven.vercel.app/",
+      "image": "/api/image/stunning-high-resolution-nature-and-landscape-backgrounds-breathtaking-scenery-in-hd-photo.jpg",
+      "createdAt": 1777507995538,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "sea-protector",
+      "name": "Sea Protector",
+      "category": "wildlife",
+      "description": "Protect and restore our oceans. Complete missions to save marine life, stop pollution, and learn about ocean conservation.",
+      "difficulty": "Medium",
+      "points": 50,
+      "icon": "🌊",
+      "externalUrl": "https://roxi-and-the-sea-god.netlify.app/",
+      "image": "/api/image/360_F_819000674_C4KBdZyevZiKOZUXUqDnx7Vq1Hjskq3g.jpg",
+      "createdAt": 1777508073745,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    },
+    {
+      "id": "eco-beach-cleaning",
+      "name": "Eco Beach Cleaning",
+      "category": "recycling",
+      "difficulty": "Medium",
+      "points": 50,
+      "externalUrl": "https://eco-sea-clean-y5i5.vercel.app/",
+      "createdAt": 1777519212590,
+      "createdByUserId": "ae7601ad-d4d6-499d-8eab-6d1c1d304bd1"
+    }
+  ],
+  "lessonCompletions": [],
+  "learningModules": [],
+  "notifications": [
+    {
+      "id": "9dfc666f-a338-4bda-bcae-059af2667440",
+      "userId": "db12e0c1-be35-47b4-b082-ebc94eb56beb",
+      "message": "New global announcements available",
+      "type": "announcement",
+      "createdAt": 1777477381874
+    },
+    {
+      "id": "50feb1c6-6095-4da9-b664-69a8f37c80d3",
+      "userId": "db12e0c1-be35-47b4-b082-ebc94eb56beb",
+      "message": "New global assignments available",
+      "type": "task",
+      "createdAt": 1777477381875
+    },
+    {
+      "id": "946a7ec6-d4f9-4645-b344-01113c0b616b",
+      "userId": "db12e0c1-be35-47b4-b082-ebc94eb56beb",
+      "message": "New school announcements available",
+      "type": "announcement",
+      "createdAt": 1777477381875
+    },
+    {
+      "id": "0161262e-19c0-420b-bf45-51988ed94bd3",
+      "userId": "db12e0c1-be35-47b4-b082-ebc94eb56beb",
+      "message": "New school assignments available",
+      "type": "task",
+      "createdAt": 1777477381875
+    }
+  ],
+  "videos": [],
+  "userVideoProgress": [],
+  "userCredits": []
+}
